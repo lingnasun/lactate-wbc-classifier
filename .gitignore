@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.env
+.env.*
+renv/library/
+renv/staging/
+rsconnect/
+.posit/
+logs/
+qa/
