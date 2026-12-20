@@ -1,0 +1,47 @@
+key,en,zh
+caption,Trajectory Subphenotype Tool,轨迹亚型分型工具
+title,Lactate–WBC Joint Trajectory Subphenotyping,乳酸与白细胞联合轨迹分型
+subtitle,Enter the first valid clinical measurements within 24 hours of ICU admission to estimate membership probabilities across five trajectory subphenotypes.,请输入入 ICU 后 24 小时内的首次有效测量值，估计五类联合轨迹的归属概率。
+inputs,Clinical Predictors,临床指标
+demo,Load Demo,填入示例
+reset,Clear,清空
+core,Demographics & Core Markers,基本信息与核心指标
+vitals,Vital Signs,生命体征
+labs,Laboratory Parameters,实验室指标
+age,Age,年龄
+lactate,Initial Lactate,首次乳酸
+wbc,Initial WBC,首次白细胞计数
+heart_rate,Heart Rate,心率
+map,MAP,平均动脉压
+respiratory_rate,Respiratory Rate,呼吸频率
+spo2,SpO₂,血氧饱和度
+platelets,Platelets,血小板
+hemoglobin,Hemoglobin,血红蛋白
+bilirubin_total,Total Bilirubin,总胆红素
+ast,AST,天冬氨酸氨基转移酶
+glucose,Glucose,血糖
+potassium,Potassium,钾
+chloride,Chloride,氯
+bicarbonate,Bicarbonate,碳酸氢根
+years,years,岁
+bpm,bpm,次/分
+permin,/min,次/分
+impute,Impute missing values using development cohort medians,使用开发队列中位数填补缺失值
+calculate,Calculate Probabilities,计算分型概率
+result,Classification Result,分型结果
+predicted,Predicted Subphenotype,预测亚型
+subtype,Subphenotype,亚型
+prob,Predicted probability,预测概率
+distribution,Probability Distribution,概率分布
+explanation,Individual SHAP Explanation,个体 SHAP 解释
+other,Other features,其他指标
+axis,Predicted probability,预测概率
+imputed,Median imputation,中位数填补
+waiting,Enter values and calculate probabilities.,输入指标后点击计算分型概率。
+empty,Enter at least one measurement.,请至少填写一项指标。
+finite,Enter finite numbers only.,请输入有限数值。
+negative,Values cannot be negative.,指标不能为负数。
+adult,Age must be at least 18 years.,年龄须满 18 岁。
+saturation,SpO₂ must be between 0 and 100%.,血氧饱和度应在 0 至 100% 之间。
+missing,Complete the missing fields or enable median imputation.,请补齐缺失指标或勾选中位数填补。
+busy,Calculating…,正在计算…
